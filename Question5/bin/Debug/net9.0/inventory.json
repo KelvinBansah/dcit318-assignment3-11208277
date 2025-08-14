@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Name": "Laptop",
+    "Quantity": 5,
+    "DateAdded": "2025-08-14T16:09:57.9380232+00:00"
+  },
+  {
+    "Id": 2,
+    "Name": "Desk Chair",
+    "Quantity": 12,
+    "DateAdded": "2025-08-14T16:09:57.9407865+00:00"
+  },
+  {
+    "Id": 3,
+    "Name": "Mouse",
+    "Quantity": 30,
+    "DateAdded": "2025-08-14T16:09:57.9407891+00:00"
+  },
+  {
+    "Id": 4,
+    "Name": "Keyboard",
+    "Quantity": 15,
+    "DateAdded": "2025-08-14T16:09:57.9407893+00:00"
+  }
+]
